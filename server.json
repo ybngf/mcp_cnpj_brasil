@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.ybngf/cnpj-brasil",
+  "title": "MCP CNPJ Brasil",
+  "description": "Consulta de empresas brasileiras: CNPJ, sócios, telefone, e-mail, busca avançada por cidade e CNAE, inaptas e dívida ativa (PGFN).",
+  "version": "1.0.0",
+  "websiteUrl": "https://cnpj.autometa.com.br",
+  "repository": { "url": "https://github.com/ybngf/mcp_cnpj_brasil", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cnpj.autometa.com.br/mcp",
+      "headers": [
+        { "name": "Authorization", "description": "Opcional. Bearer fk_... com a chave de https://cnpj.autometa.com.br/conta para limites maiores.", "isRequired": false, "isSecret": true }
+      ]
+    }
+  ]
+}

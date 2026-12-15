@@ -1,0 +1,9 @@
+{
+  "name": "cnpj-brasil",
+  "version": "1.0.0",
+  "description": "MCP CNPJ Brasil: consulta empresas brasileiras (Receita Federal), sócios, telefone, e-mail, busca avançada e dívida ativa (PGFN).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cnpj-brasil": { "httpUrl": "https://cnpj.autometa.com.br/mcp" }
+  }
+}
