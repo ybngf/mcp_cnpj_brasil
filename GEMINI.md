@@ -1,4 +1,4 @@
-# MCP CNPJ Brasil
+# AiCNPJ
 
 Consulta de empresas brasileiras a partir da base aberta da Receita Federal (CNPJ), com dívida ativa da PGFN.
 

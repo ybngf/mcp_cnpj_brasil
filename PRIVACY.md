@@ -1,9 +1,9 @@
-# Política de privacidade — MCP CNPJ Brasil
+# Política de privacidade — AiCNPJ
 
-Versão online: https://cnpj.autometa.com.br/privacidade · Atualizada em dezembro de 2026.
+Versão online: https://aicnpj.com/privacidade · Atualizada em dezembro de 2026.
 
 ## O que é o serviço
-O MCP CNPJ Brasil consulta dados **públicos** de empresas (Receita Federal e Procuradoria-Geral da Fazenda Nacional) por site, API e servidor MCP.
+O AiCNPJ consulta dados **públicos** de empresas (Receita Federal e Procuradoria-Geral da Fazenda Nacional) por site, API e servidor MCP.
 
 ## Dados que guardamos
 - **Conta (opcional):** e-mail, plano, o *hash* da chave de API (nunca a chave em si) e contadores de uso.
@@ -24,4 +24,4 @@ Você pode pedir acesso, correção ou exclusão da sua conta e dos dados dela, 
 Stripe (pagamentos) e o provedor de hospedagem, apenas na medida necessária para o serviço funcionar.
 
 ## Mudanças
-Mudanças relevantes serão publicadas nesta página. Termos de uso: https://cnpj.autometa.com.br/termos
+Mudanças relevantes serão publicadas nesta página. Termos de uso: https://aicnpj.com/termos

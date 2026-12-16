@@ -1,31 +1,31 @@
-# MCP CNPJ Brasil
+# AiCNPJ
 
-<img src="icons/icon-128.png" alt="MCP CNPJ Brasil" width="64">
+<img src="icons/icon-128.png" alt="AiCNPJ" width="64">
 
 Servidor MCP para consultar **empresas brasileiras** a partir dos dados abertos da Receita Federal (CNPJ) e da dívida ativa da União (PGFN), direto do seu assistente de IA.
 
-- **Servidor remoto:** `https://cnpj.autometa.com.br/mcp` (HTTP, *streamable HTTP*)
-- **Site:** https://cnpj.autometa.com.br
-- **Autenticação:** nenhuma para começar. Para limites maiores, use uma chave grátis de https://cnpj.autometa.com.br/conta no cabeçalho `Authorization: Bearer fk_…`.
+- **Servidor remoto:** `https://aicnpj.com/mcp` (HTTP, *streamable HTTP*)
+- **Site:** https://aicnpj.com
+- **Autenticação:** nenhuma para começar. Para limites maiores, use uma chave grátis de https://aicnpj.com/conta no cabeçalho `Authorization: Bearer fk_…`.
 - **Suporte:** suporte@autometa.com.br
 
 ## Instalar
 
-Página com botões e passo a passo: **https://cnpj.autometa.com.br/instalar**
+Página com botões e passo a passo: **https://aicnpj.com/instalar**
 
 ```bash
 # Claude Code
-claude mcp add --transport http cnpj-brasil https://cnpj.autometa.com.br/mcp
+claude mcp add --transport http cnpj-brasil https://aicnpj.com/mcp
 
 # Gemini CLI
-gemini mcp add --transport http cnpj-brasil https://cnpj.autometa.com.br/mcp
+gemini mcp add --transport http cnpj-brasil https://aicnpj.com/mcp
 # ou: gemini extensions install https://github.com/ybngf/mcp_cnpj_brasil
 ```
 
 Configuração JSON genérica (Cursor, VS Code, outros clientes):
 
 ```json
-{ "mcpServers": { "cnpj-brasil": { "type": "http", "url": "https://cnpj.autometa.com.br/mcp" } } }
+{ "mcpServers": { "cnpj-brasil": { "type": "http", "url": "https://aicnpj.com/mcp" } } }
 ```
 
 Claude (site e app) e ChatGPT: adicione como conector personalizado com a URL acima, sem autenticação (passo a passo na página de instalação).
@@ -58,7 +58,7 @@ Todas as ferramentas, exceto `deixar_avaliacao`, são somente leitura.
 
 ## Documentos
 
-- [Política de privacidade](PRIVACY.md) · [Termos de uso](https://cnpj.autometa.com.br/termos)
-- Guia para agentes: https://cnpj.autometa.com.br/agentes · https://cnpj.autometa.com.br/llms.txt
+- [Política de privacidade](PRIVACY.md) · [Termos de uso](https://aicnpj.com/termos)
+- Guia para agentes: https://aicnpj.com/agentes · https://aicnpj.com/llms.txt
 
 Este repositório contém apenas os arquivos de distribuição (manifestos, ícones e documentação). O serviço roda em servidor próprio.
